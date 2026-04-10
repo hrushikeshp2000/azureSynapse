@@ -4,12 +4,23 @@ This repository contains my hands-on learning and projects for **Azure Synapse A
 
 ---
 
+## 🎯 Purpose of This Repository
+
+This repository is designed to:
+
+* Build **real-world Azure Data Engineering projects**
+* Practice **SQL, Spark, and pipeline orchestration**
+* Demonstrate **end-to-end data pipeline implementation**
+* Serve as a **portfolio for Data Engineer roles**
+
+---
+
 ## 📂 Repository Structure
 
 ```
-SYNAPSE/
+azureSynapse/
 │
-├── projects/
+├── projects/                 # 🔥 End-to-end projects (main focus)
 │   ├── incremental-load/
 │   │   ├── architecture.md
 │   │   ├── pipeline-flow.md
@@ -34,25 +45,25 @@ SYNAPSE/
 │       ├── streaming-concepts.md
 │       └── implementation.md
 │
-├── sql/
+├── sql/                      # SQL scripts (DDL, DML, performance)
 │   ├── ddl/
 │   ├── dml/
 │   └── performance/
 │
-├── notebooks/
+├── notebooks/                # PySpark and Spark SQL
 │   ├── pyspark/
 │   └── spark-sql/
 │
-├── pipelines/
+├── pipelines/                # Pipeline concepts & orchestration
 │   ├── ingestion/
 │   └── orchestration/
 │
-├── env/
-├── data/
-├── integration/
-├── monitoring/
-├── scripts/
-├── docs/
+├── env/                      # Environment setup (DEV/QA/PROD)
+├── data/                     # Sample datasets for practice
+├── integration/              # ADF, Synapse, Databricks integration
+├── monitoring/               # Logging and debugging
+├── scripts/                  # CI/CD and automation
+├── docs/                     # Concepts & interview preparation
 │
 └── README.md
 ```
@@ -101,6 +112,7 @@ To build strong expertise in **Azure Data Engineering** and transition into a Da
 * Implement Spark transformations
 
 ---
+
 ## 🧰 Git Commands Cheat Sheet (Daily Usage)
 
 This section contains the most commonly used Git commands for working locally and syncing with GitHub.
