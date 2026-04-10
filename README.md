@@ -101,4 +101,146 @@ To build strong expertise in **Azure Data Engineering** and transition into a Da
 * Implement Spark transformations
 
 ---
-# azureSynapse
+## 🧰 Git Commands Cheat Sheet (Daily Usage)
+
+This section contains the most commonly used Git commands for working locally and syncing with GitHub.
+
+---
+
+### 🔹 Basic Workflow (Daily Commands)
+
+```bash
+git status
+```
+
+Check current changes in your repository
+
+```bash
+git add .
+```
+
+Stage all changes
+
+```bash
+git commit -m "your message"
+```
+
+Save changes locally with a message
+
+```bash
+git push
+```
+
+Push changes to GitHub
+
+---
+
+### 🔹 Get Latest Changes
+
+```bash
+git pull
+```
+
+Fetch and merge latest changes from remote repository
+
+---
+
+### 🔹 Branch Management
+
+```bash
+git branch
+```
+
+List all branches
+
+```bash
+git checkout -b dev
+```
+
+Create and switch to a new branch
+
+```bash
+git checkout main
+```
+
+Switch to main branch
+
+---
+
+### 🔹 View Changes
+
+```bash
+git diff
+```
+
+See detailed changes before committing
+
+---
+
+### 🔹 View Commit History
+
+```bash
+git log --oneline
+```
+
+View concise commit history
+
+---
+
+### 🔹 Undo Changes
+
+Undo file changes before staging:
+
+```bash
+git restore <file>
+```
+
+Unstage a file:
+
+```bash
+git reset <file>
+```
+
+Undo last commit (keep changes):
+
+```bash
+git reset --soft HEAD~1
+```
+
+---
+
+### 🔹 Clean Untracked Files
+
+```bash
+git clean -fd
+```
+
+Remove untracked files and folders
+
+---
+
+### 🔹 Clone Repository
+
+```bash
+git clone <repository-url>
+```
+
+Clone a GitHub repository locally
+
+---
+
+### ⚠️ Important Notes
+
+* Avoid using `git push -f` unless necessary
+* Commit frequently with meaningful messages
+* Always check `git status` before committing
+
+---
+
+### 🚀 Simple Workflow Summary
+
+```
+Make changes → git add → git commit → git push
+```
+
+---
